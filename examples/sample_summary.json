@@ -1,0 +1,24 @@
+{
+  "currency": "INR",
+  "tolerance": 0.01,
+  "books_rows": 12,
+  "books_unique_invoices": 11,
+  "gstr2b_rows": 11,
+  "gstr2b_unique_invoices": 11,
+  "books_total": 1062000.00,
+  "gstr2b_total": 935740.00,
+  "classifications": {
+    "matched": 7,
+    "amount_mismatch": 1,
+    "tax_split_mismatch": 1,
+    "missing_in_2b": 2,
+    "in_2b_only": 2,
+    "duplicate_in_books": 1
+  },
+  "missing_in_2b_invoices": [
+    { "invoice_no": "INV-1004", "itc_at_risk": 36000.00, "risk_level": "high" },
+    { "invoice_no": "INV-1005", "itc_at_risk": 13500.00, "risk_level": "medium" }
+  ],
+  "itc_at_risk_total": 49500.00,
+  "validator": { "checks": 19, "errors": 0 }
+}
